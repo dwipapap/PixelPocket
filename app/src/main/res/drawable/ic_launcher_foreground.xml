@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer circle - coin shape -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,27
+                         C68.91,27 81,39.09 81,54
+                         C81,68.91 68.91,81 54,81
+                         C39.09,81 27,68.91 27,54
+                         C27,39.09 39.09,27 54,27Z"/>
+    
+    <!-- Inner circle for coin depth -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M54,32
+                         C66.15,32 76,41.85 76,54
+                         C76,66.15 66.15,76 54,76
+                         C41.85,76 32,66.15 32,54
+                         C32,41.85 41.85,32 54,32Z"/>
+    
+    <!-- P letter for PixelPocket -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,42 L44,66 L50,66 L50,57 L58,57 
+                         C64,57 68,53 68,49.5 
+                         C68,46 64,42 58,42 L44,42Z
+                         M50,47 L56,47 
+                         C59,47 62,48 62,49.5 
+                         C62,51 59,52 56,52 L50,52 L50,47Z"/>
+    
+    <!-- Small pixel accents -->
+    <path
+        android:fillColor="#E899A3"
+        android:pathData="M36,36 L40,36 L40,40 L36,40 Z"/>
+    <path
+        android:fillColor="#E899A3"
+        android:pathData="M68,68 L72,68 L72,72 L68,72 Z"/>
+</vector>

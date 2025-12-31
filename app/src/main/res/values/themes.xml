@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PixelPocket" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/pastel_pink</item>
+        <item name="android:navigationBarColor">@color/cream_white</item>
+        <item name="android:windowBackground">@color/cream_white</item>
+    </style>
+
+    <style name="Theme.PixelPocket.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.PixelPocket</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pastel_pink">#FFFFB6C1</color>
+    <color name="pastel_purple">#FFDDA0DD</color>
+    <color name="pastel_blue">#FFADD8E6</color>
+    <color name="pastel_mint">#FF98FB98</color>
+    <color name="pastel_yellow">#FFFFFACD</color>
+    <color name="cream_white">#FFFFF8E7</color>
+    <color name="soft_gray">#FFF5F5F5</color>
+    <color name="dark_text">#FF2D2D2D</color>
+    <color name="splash_background">#FFFFB6C1</color>
+</resources>
